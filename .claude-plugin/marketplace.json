@@ -1,0 +1,27 @@
+{
+  "name": "social-media-skills",
+  "description": "Agent skills that do the research behind your social posts",
+  "owner": {
+    "name": "Distinctful",
+    "url": "https://www.distinctful.com"
+  },
+  "plugins": [
+    {
+      "name": "social-media-skills",
+      "displayName": "Social Media Skills",
+      "description": "Six skills that work out who you post for, find posts that beat their creator's usual, pull buying questions from customer messages, and review what worked last week. You write the posts.",
+      "source": "./",
+      "strict": false,
+      "category": "marketing",
+      "tags": ["social-media", "content-marketing", "newsletter", "research"],
+      "skills": [
+        "./business-brief",
+        "./outlier-research",
+        "./buying-questions",
+        "./newsletter-to-posts",
+        "./what-worked",
+        "./plan-the-week"
+      ]
+    }
+  ]
+}
