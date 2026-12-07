@@ -68,7 +68,7 @@ In Claude on the web or desktop, open Customize, then Skills, and upload each `.
 
 If you have connected a tool that holds your posts, analytics, newsletter, or calendar, the skills use it instead of asking you to paste. Each skill shows what it will save and waits for your yes. Nothing is scheduled or published.
 
-These skills are made by [Distinctful](https://www.distinctful.com), and its connector is one such tool.
+These skills are made by [Distinctful](https://www.distinctful.com/?utm_source=github&utm_medium=readme&utm_campaign=social-media-skills), and its connector is one such tool.
 
 ## License
 
