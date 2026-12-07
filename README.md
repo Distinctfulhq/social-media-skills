@@ -86,7 +86,7 @@ In Claude Code you can also install the six as one plugin:
 /plugin install social-media-skills --marketplace Distinctfulhq/social-media-skills
 ```
 
-In Claude on the web or desktop, open Customize, then Skills, and upload each `.zip` from the `dist` folder.
+In Claude on the web or desktop, download each skill's `.zip` from the [latest release](https://github.com/Distinctfulhq/social-media-skills/releases/latest), then open Customize, then Skills, and upload it.
 
 ## Connected tools
 
