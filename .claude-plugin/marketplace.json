@@ -13,14 +13,19 @@
       "source": "./",
       "strict": false,
       "category": "marketing",
-      "tags": ["social-media", "content-marketing", "newsletter", "research"],
+      "tags": [
+        "social-media",
+        "content-marketing",
+        "newsletter",
+        "research"
+      ],
       "skills": [
-        "./business-brief",
-        "./outlier-research",
-        "./buying-questions",
-        "./newsletter-to-posts",
-        "./what-worked",
-        "./plan-the-week"
+        "./skills/business-brief",
+        "./skills/outlier-research",
+        "./skills/buying-questions",
+        "./skills/newsletter-to-posts",
+        "./skills/what-worked",
+        "./skills/plan-the-week"
       ]
     }
   ]
