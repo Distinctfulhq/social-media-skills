@@ -2,26 +2,54 @@
 
 Six agent skills that do the research behind your posts. They work out who you are posting for, what is working in your space, what your customers ask before they buy, and what worked last week. You write the posts.
 
-Each skill is a folder with a `SKILL.md`, the open Agent Skills format, so they run in Claude, Codex, Grok Build, Cursor, Gemini CLI, GitHub Copilot, and most other agents that read skills. They need no account. Each one runs on what you tell it, what you paste, and what it can read in public.
+Free and MIT licensed. No API key, no signup, nothing to connect. Each one runs on what you tell it, what you paste, and what it can read in public.
+
+Each skill is a folder with a `SKILL.md`, the open [Agent Skills](https://agentskills.io) format, so they run in Claude, Codex, Grok Build, Cursor, Gemini CLI, GitHub Copilot, and most other agents that read skills.
 
 ```
 npx skills add Distinctfulhq/social-media-skills
 ```
 
-Then ask your agent to run business-brief.
+Or paste this into your agent:
+
+```
+Install the skills from https://github.com/Distinctfulhq/social-media-skills, then run business-brief.
+```
 
 ## The loop
 
 | Skill | You give it | You get |
 | --- | --- | --- |
-| **business-brief** | A short interview | A one-page brief that the other skills read |
-| **outlier-research** | Creators to study | The posts that beat each creator's usual, what those posts share, and angles for your business |
-| **buying-questions** | Customer DMs, emails, or call notes | The questions people ask before paying, ranked, with a post angle for the top three |
-| **newsletter-to-posts** | One newsletter issue | The ideas that stand on their own, each with a post angle |
-| **plan-the-week** | Nothing new | Next week's slots with one angle each |
-| **what-worked** | Last week's numbers | What beat your usual, and one bet for next week |
+| [business-brief](skills/business-brief) | A short interview | A one-page brief that the other skills read |
+| [outlier-research](skills/outlier-research) | Creators to study | The posts that beat each creator's usual, what those posts share, and angles for your business |
+| [buying-questions](skills/buying-questions) | Customer DMs, emails, or call notes | The questions people ask before paying, ranked, with a post angle for the top three |
+| [newsletter-to-posts](skills/newsletter-to-posts) | One newsletter issue | The ideas that stand on their own, each with a post angle |
+| [plan-the-week](skills/plan-the-week) | Nothing new | Next week's slots with one angle each |
+| [what-worked](skills/what-worked) | Last week's numbers | What beat your usual, and one bet for next week |
 
 Run **business-brief** first. Run **plan-the-week** before each week and **what-worked** after it. The review ends in one bet, and the next plan starts from that bet.
+
+## Things to ask
+
+```text
+Run business-brief. I run a bookkeeping practice for Etsy sellers.
+```
+
+```text
+Find the outlier posts from @creator on YouTube and tell me what they share.
+```
+
+```text
+Here are 40 DMs from people who asked about my coaching. What do they ask before they buy?
+```
+
+```text
+Pull the post ideas out of this newsletter issue.
+```
+
+```text
+Here are last week's numbers. What worked, and what should I bet on next week?
+```
 
 ## What a run looks like
 
