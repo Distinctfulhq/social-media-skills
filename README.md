@@ -1,8 +1,8 @@
-# Distinctful Skills
+# Social media skills
 
 Six skills for Claude and Codex that do the research behind your posts. They work out who you are posting for, what is working in your space, what your customers ask before they buy, and what worked last week. You write the posts.
 
-The skills work on their own, with no account. If you use Distinctful, they also read your workspace and save what they find there.
+They need no account and no other tool. Each one runs on what you tell it, what you paste, and the few platforms that publish public numbers.
 
 ## The loop
 
@@ -37,11 +37,10 @@ Claude on the web has no folder to save to. There the skills hand you a file. Ke
 
 Outlier research needs each creator's recent posts with a count for each.
 
-- Bluesky and YouTube publish these in public feeds. Give the skill a handle or a channel ID and it reads them.
+- Bluesky and YouTube publish these in public feeds. Give the skill a handle, or let it search YouTube for the creators your buyers already watch.
 - LinkedIn public pages usually show the ten latest posts with reactions and comments.
 - X, Instagram, Threads, and TikTok do not show recent posts with counts to a plain fetch. For these the skill asks you for screenshots, a pasted list, or an export.
 
-Connected to Distinctful, the skill reads Instagram, Threads, and X posts from Discover, already scored against each creator's usual.
 
 ## Install
 
@@ -51,30 +50,11 @@ Each folder is one skill. The `dist` folder holds the same skills as `.zip` file
 - **Claude Code:** copy each skill folder into `~/.claude/skills/`.
 - **Codex:** copy each skill folder into `~/.codex/skills/`.
 
-## Connect Distinctful (optional)
+## Connected tools
 
-You need a Distinctful account with an active plan or trial. The server address is `https://app.distinctful.com/api/mcp`. You sign in to Distinctful the first time. There is no API key.
+If you have connected a tool that holds your posts, analytics, newsletter, or calendar, the skills use it instead of asking you to paste. Each skill shows what it will save and waits for your yes. Nothing is scheduled or published.
 
-- **Claude:** add Distinctful from the connector directory at https://claude.ai/directory/connectors/distinctful. You can also open Customize, then Connectors, choose Add custom connector, and paste the address.
-- **Claude Code:** run `claude mcp add --transport http distinctful https://app.distinctful.com/api/mcp`, then run `/mcp` and sign in.
-- **Codex:** run `codex mcp add distinctful --url https://app.distinctful.com/api/mcp`, then `codex mcp login distinctful`.
-
-Setup guides for every client: https://www.distinctful.com/docs/mcp-server
-
-## What gets saved when connected
-
-Each skill shows you exactly what it will save and waits for your yes. Customer quotes are anonymized before anything is stored.
-
-| Skill | Saves to |
-| --- | --- |
-| business-brief | Your Content Strategy, plus the full brief as an idea titled "Business Brief" |
-| outlier-research | A note in the "Outlier Research" folder in Ideas, plus any Discover posts you choose to keep |
-| buying-questions | The "Buying Questions" folder in Ideas |
-| newsletter-to-posts | The "Newsletter Ideas" folder in Ideas |
-| what-worked | The "Weekly Reviews" folder in Ideas |
-| plan-the-week | Dated drafts on your calendar. Each holds the angle and no post text. |
-
-Nothing is scheduled or published by these skills. A draft goes out only when you schedule it in Distinctful.
+These skills are made by [Distinctful](https://www.distinctful.com), and its connector is one such tool.
 
 ## License
 

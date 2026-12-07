@@ -5,23 +5,25 @@ description: "Finds posts that beat their creator's usual, explains what they sh
 
 Find the posts that did far better than their own creator usually does, explain what they share, and map that to the user's business. A big account's average post proves little. A post at 5x its creator's **usual** shows that the idea, hook, or format worked.
 
-**Connected** means the Distinctful connector is loaded, so a `get_discover_posts` tool exists. When connected, read [DISTINCTFUL.md](DISTINCTFUL.md) before step 1: it replaces steps 2 and 3 and adds a save. Otherwise skip it.
+**Connected tools.** If a connected tool returns other creators' posts with counts, or already scores posts against their creator's usual, use it in step 2 instead of collecting by hand. Report its numbers exactly as given.
 
 ## Steps
 
-1. **Read the brief and set the scope.** Read the user's **brief** from `content-notes/brief.md` or this conversation. With none, ask what they sell, who buys it, and where they post, then carry on. Ask for creators to study, or for a topic and platform so you can propose creators. Done when you can name each account.
-2. **Collect.** Read [COLLECTING.md](COLLECTING.md) and get each creator's recent posts with a count for each. Done when every creator has at least 8 posts with the same count, or you have told the user which creators fell short and why.
+1. **Read the brief and set the scope.** Read the user's **brief** from `content-notes/brief.md` or this conversation. With none, ask what they sell, who buys it, and where they post, then carry on. Unless the user already named creators, ask for creators to study, or for a topic so you can propose some. Ask these in one message. Research the platforms the user posts on unless they name others. Done when you can name each account.
+2. **Collect.** Read [COLLECTING.md](COLLECTING.md), which also covers finding creators, and get each creator's recent posts with a count for each. Done when every creator has posts to score, or you have told the user which creators fell short and why.
 3. **Score** each creator separately.
-   - Use one count for the whole creator: views when every post has them, likes otherwise. Say which.
-   - Leave out posts under 3 days old. Their counts are still climbing.
-   - Keep short video apart from long video.
-   - A post's **multiple** is its count divided by the median of that creator's other posts.
+   - Use one count for the creator: views when the posts have them, likes otherwise. Say which. A post that has only the other count is left out and listed under **Limits**.
+   - Leave out posts from the last 3 calendar days. Their counts are still climbing.
+   - Score short video and long video as separate groups.
+   - A group needs 8 posts. With 5 to 7, score it and label it a rough read. With fewer than 5, do not score it.
+   - When the group's median is under 100 views, or under 10 likes where there are no views, do not score it: at that size, multiples are noise.
+   - A post's **usual** is the median of the other posts in its group. Its **multiple** is its count divided by its usual.
    - A **standout** is a post at 2x or more.
    - A missing count is unknown, never zero.
-4. **Read the standouts.** Read the top 5 to 10 in full, plus 2 typical posts from the same creators for contrast. For each, note the hook (first line or first 3 seconds), structure, format, length, topic, and timing.
+4. **Read the standouts.** Read the top 5 to 10 in full, plus 2 typical posts from the same creators for contrast. For each, note the hook (first line or first 3 seconds), structure, format, length, topic, and timing. When you have only titles or descriptions, work from those and label everything that follows "from titles only". Tell the user that titles show what a post was about, not why it worked.
 5. **Find the patterns.** A **pattern** is a trait that two or more standouts share and the typical posts lack. A trait seen in one standout is a **lead**, labeled as one. Keep what the counts show apart from what you infer.
-6. **Map to the business.** Write 3 to 5 **angles**. Each names the pattern, the user's own subject it applies to, and the pillar or offer it serves. An angle is an idea and a shape. It never borrows wording. Say plainly when a pattern does not fit the business.
-7. **Deliver.** Show the findings in the format below. When you can write files, save them to `content-notes/research/[date]-[scope].md`. Done when the user has the findings and knows where they are saved.
+6. **Map to the business.** Write one **angle** per pattern or lead, up to 5. Label an angle built on a lead. Each names the pattern, the user's own subject it applies to, and the pillar or offer it serves. An angle is an idea and a shape. It never borrows wording. Say plainly when a pattern does not fit the business.
+7. **Deliver.** Show the findings in the format below. When you can write files, save them to `content-notes/research/[date]-[topic in two or three words].md`. Done when the user has the findings and knows where they are saved.
 
 ## Findings format
 
@@ -40,7 +42,7 @@ Find the posts that did far better than their own creator usually does, explain 
 **Angles for [business]**
 1. [pattern] applied to [their subject]. Serves [pillar or offer] because [reason].
 
-**Not covered**: [creators or platforms with too few posts, and why]
+**Limits**: [creators or platforms not covered and why, rough reads, posts left out, and anything read from titles only]
 ```
 
 Other creators' posts are their work. Never present their wording or their results as the user's.

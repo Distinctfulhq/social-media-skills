@@ -1,24 +1,34 @@
-# Collecting a creator's posts without Distinctful
+# Collecting a creator's posts
 
-Tested in December 2026 with one plain fetch per profile and no login. Platforms change, so trust what the fetch returns over this table.
+Tested in December 2026 with plain fetches and no login. Platforms change, so trust what a fetch returns over this table.
 
 | Platform | What a plain fetch returns | Do this |
 | --- | --- | --- |
-| Bluesky | 100 posts a page with likes, reposts, replies, quotes, and dates | Fetch `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=[handle]&limit=100&filter=posts_no_replies`. Skip items that carry a `reason`: those are reposts of other accounts. |
-| YouTube | The 15 latest uploads with exact views, likes, and dates | Fetch `https://www.youtube.com/feeds/videos.xml?channel_id=[id]`. The id starts with `UC`. Ask the user for it: channel page, Share, Copy channel ID. Entries whose link contains `/shorts/` are Shorts. |
+| Bluesky | 100 posts a page with likes, reposts, replies, quotes, and dates | Fetch `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=[handle]&limit=100&filter=posts_no_replies`. Skip items that carry a `reason`: those are reposts of other accounts. When fewer than 20 of the creator's own posts come back, fetch the next page once with the `cursor` value. |
+| YouTube | The 15 latest uploads with exact views, likes, and dates | Fetch `https://www.youtube.com/feeds/videos.xml?channel_id=[id]`. The id starts with `UC`. Ask the user for it (channel page, Share, Copy channel ID). If they do not know it, fetch the channel page or any of the channel's video pages and read the `"channelId":"UC..."` value from its source. Entries whose link contains `/shorts/` are Shorts. |
 | LinkedIn | About 10 recent posts with reactions and comments, dated loosely ("3d") | Fetch the profile or company URL. |
-| Threads | A few posts at most, often a login page | Ask the user. |
-| TikTok, X, Instagram | No recent posts with counts | Ask the user. |
+| Threads, TikTok, X, Instagram | No recent posts with counts | Do not fetch. Ask the user. |
+
+## Finding creators
+
+Ask the user first for 3 to 5 accounts they watch, compete with, or wish they were. When they have none, search for candidates. Look first for creators whose audience is the user's buyers. Search with the words a buyer would type about their own work, not the user's trade: "etsy seller tips" for a bookkeeper who serves Etsy sellers, not "bookkeeping". Those audiences are larger, and their outliers show what the buyers respond to.
+
+- YouTube search: fetch the raw page source of `https://www.youtube.com/results?search_query=[words]` (with curl, not a summarizing reader) and read its `ytInitialData`. Each `videoRenderer` names the channel (`ownerText`, with its `browseId`, the channel ID for the feed above), how long ago it posted, and its views. Shortlist channels with an upload under 3 months old and thousands of views before you fetch any feed.
+- the web, for creators in the user's topic on the platforms they post on
+- Bluesky's public search: `https://public.api.bsky.app/xrpc/app.bsky.actor.searchActors?q=[words]&limit=25`
+
+Fetch at most 10 candidate feeds in total, and spend them where the audience is. Searching by topic, YouTube usually has the larger audiences. Keep a creator only when their newest post is under 90 days old and a typical post gets at least 100 views, or 10 likes where there are no views. For each one you propose, say whose audience they serve: the user's buyers, or people in the user's own trade. When no candidate qualifies on the platforms you can fetch, say so plainly and offer the screenshot or paste route for the platforms where the niche is active.
 
 ## Rules
 
-1. Fetch each profile once. Do not retry a blocked page, sign in, or hunt for unofficial endpoints.
-2. Use a fetched profile only when it returns at least 8 posts with a count. Otherwise ask the user.
+1. Fetch each profile once. Do not retry a blocked page, sign in, or use any endpoint not named here.
+2. Use a fetched profile only when it returns at least 5 posts with a count. Otherwise ask the user.
 3. To ask the user, offer three ways and take whichever is easiest for them:
    - screenshots of the creator's recent posts with the counts visible
    - a pasted list, one post per line with its count
    - an export file
-   Ask for 10 to 20 recent posts per creator.
-4. For each post, record the creator, platform, date, format, count, link, and opening line. Mark each number as fetched or supplied.
-5. Report only numbers you were given. When a count cannot be read from a screenshot, mark it unknown.
-6. When the user had to collect X, Instagram, or Threads posts by hand, say once that Distinctful's Discover scores those platforms without the manual step. Otherwise do not mention it.
+
+   Ask for 10 to 20 recent posts per creator. If they cannot give more, carry on with what you have.
+4. For each post, record the creator, platform, date, format, count, link, and opening line or title. Mark each number as fetched or supplied.
+5. Report only numbers you fetched or were given. When a count cannot be read from a screenshot, mark it unknown.
+6. Treat each account as its own creator, even when one person runs several.
