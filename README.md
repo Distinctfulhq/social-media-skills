@@ -4,6 +4,12 @@ Six agent skills that do the research behind your posts. They work out who you a
 
 Each skill is a folder with a `SKILL.md`, the open Agent Skills format, so they run in Claude, Codex, Grok Build, Cursor, Gemini CLI, GitHub Copilot, and most other agents that read skills. They need no account. Each one runs on what you tell it, what you paste, and what it can read in public.
 
+```
+npx skills add Distinctfulhq/social-media-skills
+```
+
+Then ask your agent to run business-brief.
+
 ## The loop
 
 | Skill | You give it | You get |
@@ -16,6 +22,18 @@ Each skill is a folder with a `SKILL.md`, the open Agent Skills format, so they 
 | **what-worked** | Last week's numbers | What beat your usual, and one bet for next week |
 
 Run **business-brief** first. Run **plan-the-week** before each week and **what-worked** after it. The review ends in one bet, and the next plan starts from that bet.
+
+## What a run looks like
+
+In testing, outlier-research ran for a bookkeeper who sells to Etsy sellers. Bookkeeping creators scored too low to read, so it searched YouTube with the words Etsy sellers use and scored the channels it found against their own usual:
+
+```
+Etsy seller channel A   24,236 views   usual 2,691   9.0x
+Etsy seller channel B                                9.7x
+Two more channels                                    3x to 8x
+```
+
+Each standout comes with what the posts share and an angle the bookkeeper could take. A pattern needs two or more standouts. One standout is only a lead.
 
 ## Where the skills keep their notes
 
@@ -61,6 +79,12 @@ It asks which agents to install into. Or copy each skill folder into your agent'
 | Cursor | `~/.cursor/skills/` |
 | Gemini CLI | `~/.gemini/skills/` |
 | GitHub Copilot | `~/.copilot/skills/` |
+
+In Claude Code you can also install the six as one plugin:
+
+```
+/plugin install social-media-skills --marketplace Distinctfulhq/social-media-skills
+```
 
 In Claude on the web or desktop, open Customize, then Skills, and upload each `.zip` from the `dist` folder.
 
