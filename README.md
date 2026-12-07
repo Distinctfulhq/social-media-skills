@@ -69,7 +69,7 @@ Install all six into the agents you use:
 npx skills add Distinctfulhq/social-media-skills
 ```
 
-It asks which agents to install into. Or copy each skill folder into your agent's skills folder yourself:
+It asks which agents to install into. Or copy each folder in `skills/` into your agent's skills folder yourself:
 
 | Agent | Skills folder |
 | --- | --- |
