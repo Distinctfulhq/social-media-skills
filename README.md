@@ -1,8 +1,8 @@
 # Social media skills
 
-Six skills for Claude and Codex that do the research behind your posts. They work out who you are posting for, what is working in your space, what your customers ask before they buy, and what worked last week. You write the posts.
+Six agent skills that do the research behind your posts. They work out who you are posting for, what is working in your space, what your customers ask before they buy, and what worked last week. You write the posts.
 
-They need no account and no other tool. Each one runs on what you tell it, what you paste, and the few platforms that publish public numbers.
+Each skill is a folder with a `SKILL.md`, the open Agent Skills format, so they run in Claude, Codex, Grok Build, Cursor, Gemini CLI, GitHub Copilot, and most other agents that read skills. They need no account. Each one runs on what you tell it, what you paste, and what it can read in public.
 
 ## The loop
 
@@ -31,7 +31,7 @@ content-notes/
   reviews/
 ```
 
-Claude on the web has no folder to save to. There the skills hand you a file. Keep the brief in a Project so every chat can read it.
+In a chat app with no file access, the skills hand you a file instead. Keep the brief somewhere every chat can read it, such as a project.
 
 ## Reading other accounts
 
@@ -39,16 +39,30 @@ Outlier research needs each creator's recent posts with a count for each.
 
 - Bluesky and YouTube publish these in public feeds. Give the skill a handle, or let it search YouTube for the creators your buyers already watch.
 - LinkedIn public pages usually show the ten latest posts with reactions and comments.
-- X, Instagram, Threads, and TikTok do not show recent posts with counts to a plain fetch. For these the skill asks you for screenshots, a pasted list, or an export.
+- TikTok, Instagram, and X show a login page to a plain fetch, but a real browser sees the posts with their views. If your agent can drive a browser, the skill reads them there.
+- Without a browser, the skill asks you for screenshots, a pasted list, or an export.
 
 
 ## Install
 
-Each folder is one skill. The `dist` folder holds the same skills as `.zip` files.
+Install all six into the agents you use:
 
-- **Claude (web or desktop):** open Customize, then Skills, and upload each `.zip` from `dist`.
-- **Claude Code:** copy each skill folder into `~/.claude/skills/`.
-- **Codex:** copy each skill folder into `~/.codex/skills/`.
+```
+npx skills add Distinctfulhq/social-media-skills
+```
+
+It asks which agents to install into. Or copy each skill folder into your agent's skills folder yourself:
+
+| Agent | Skills folder |
+| --- | --- |
+| Claude Code | `~/.claude/skills/` |
+| Codex | `~/.agents/skills/` |
+| Grok Build | `~/.grok/skills/` |
+| Cursor | `~/.cursor/skills/` |
+| Gemini CLI | `~/.gemini/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` |
+
+In Claude on the web or desktop, open Customize, then Skills, and upload each `.zip` from the `dist` folder.
 
 ## Connected tools
 
