@@ -11,21 +11,13 @@
       "displayName": "Social Media Skills",
       "description": "Six skills that work out who you post for, find posts that beat their creator's usual, pull buying questions from customer messages, and review what worked last week. You write the posts.",
       "source": "./",
-      "strict": false,
+      "strict": true,
       "category": "marketing",
       "tags": [
         "social-media",
         "content-marketing",
         "newsletter",
         "research"
-      ],
-      "skills": [
-        "./skills/business-brief",
-        "./skills/outlier-research",
-        "./skills/buying-questions",
-        "./skills/newsletter-to-posts",
-        "./skills/what-worked",
-        "./skills/plan-the-week"
       ]
     }
   ]
