@@ -7,7 +7,18 @@ Tested in December 2026 with plain fetches and no login. Platforms change, so tr
 | Bluesky | 100 posts a page with likes, reposts, replies, quotes, and dates | Fetch `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=[handle]&limit=100&filter=posts_no_replies`. Skip items that carry a `reason`: those are reposts of other accounts. When fewer than 20 of the creator's own posts come back, fetch the next page once with the `cursor` value. |
 | YouTube | The 15 latest uploads with exact views, likes, and dates | Fetch `https://www.youtube.com/feeds/videos.xml?channel_id=[id]`. The id starts with `UC`. Ask the user for it (channel page, Share, Copy channel ID). If they do not know it, fetch the channel page or any of the channel's video pages and read the `"channelId":"UC..."` value from its source. Entries whose link contains `/shorts/` are Shorts. |
 | LinkedIn | About 10 recent posts with reactions and comments, dated loosely ("3d") | Fetch the profile or company URL. |
-| Threads, TikTok, X, Instagram | No recent posts with counts | Do not fetch. Ask the user. |
+| TikTok, Instagram, X, Threads | A login page or an empty shell | Use a browser if you have one, as below. Otherwise ask the user. |
+
+## With a browser
+
+If you can drive a real browser, such as a browser extension, a browser tool, or computer use, open the profile page and read what it shows a visitor. Tested logged out in December 2026:
+
+- TikTok, `https://www.tiktok.com/@[handle]`: about 30 posts with views. Open a post for its date.
+- Instagram, `https://www.instagram.com/[handle]/reels/`: 12 Reels with views, with no dates on the grid. Open a Reel for its date.
+- X, `https://x.com/[handle]`: about 5 posts with views, likes, reposts, and replies, then a login wall.
+- Threads: not tested.
+
+Scroll at a person's pace and take only the posts you need. Never post, follow, like, or message. Use the user's own signed-in browser only when they offer it. Signed in, X shows more posts.
 
 ## Finding creators
 

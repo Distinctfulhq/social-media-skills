@@ -15,6 +15,8 @@ Grade last week's **bet**, show what beat the user's **usual** and why, and end 
    - Bluesky: `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=[handle]&limit=100&filter=posts_no_replies`
    - YouTube, 15 latest uploads: `https://www.youtube.com/feeds/videos.xml?channel_id=[id starting UC]`
 
+   With a browser, the user's own TikTok profile, Instagram Reels tab, and X profile show views on each post. Read them the way a visitor would, and never post or like.
+
    Done when every platform is read, or you have said which one is missing.
 4. **Find the winners** on each platform.
    - The **usual** is the median count of the posts from before the window. Use views when every post has them, likes otherwise. Say which. On X, views are impressions.
