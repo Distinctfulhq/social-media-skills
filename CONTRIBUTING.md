@@ -10,8 +10,9 @@ These skills do the research behind social posts. A new skill should find, score
 
 - One folder in `skills/` with a `SKILL.md`. The `name` in its frontmatter matches the folder name.
 - The description says what the skill does and when to use it, in under 200 characters.
-- Plain Markdown only. No scripts, binaries, or install steps.
-- No API keys or accounts. If a connected tool would help, the skill still works without it.
+- Plain Markdown, plus the shared `scripts/fetch.py` where a skill fetches public data. It uses only the Python standard library. No binaries or install steps.
+- No API key or account is required. An optional key may make a fetch more reliable, and the skill still works without it.
+- `COLLECTING.md`, `YOUR-NUMBERS.md`, and `scripts/fetch.py` are copied into each skill that uses them, so each skill installs on its own. Edit one copy, then copy it to the others. A check fails when the copies differ.
 - Numbers come from what the skill fetched or what the person gave it, never from a guess.
 
 ## Before you open a pull request

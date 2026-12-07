@@ -2,6 +2,18 @@
 
 Tested in December 2026 with plain fetches and no login. Platforms change, so trust what a fetch returns over this table.
 
+## Fastest: the script
+
+If you can run Python 3, `scripts/fetch.py` in this skill's folder makes the Bluesky and YouTube fetches below and does the scoring. It prints JSON.
+
+- `python3 scripts/fetch.py youtube-channel @handle`: the feed, the videos tab, and the Shorts tab, merged
+- `python3 scripts/fetch.py youtube-search "etsy seller tips"`: this month's videos, most viewed first. Add `--any-date` to find creators by relevance instead.
+- `python3 scripts/fetch.py youtube-video [id]`: exact date, views, and description
+- `python3 scripts/fetch.py bluesky-posts [handle]`: up to a year of posts
+- `python3 scripts/fetch.py score [file]`: the usual, multiple, and read for each post, by the rules in the skill
+
+Save a fetch to a file and pass the file to `score`. Use the numbers it prints rather than redoing the math. When a command fails, use the table below.
+
 | Platform | What a plain fetch returns | Do this |
 | --- | --- | --- |
 | Bluesky | 100 posts a page with likes, reposts, replies, quotes, and dates | Fetch `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=[handle]&limit=100&filter=posts_no_replies`. Skip items that carry a `reason`: those are reposts of other accounts. When fewer than 20 of the creator's own posts come back, fetch the next page once with the `cursor` value. |
@@ -13,9 +25,10 @@ Tested in December 2026 with plain fetches and no login. Platforms change, so tr
 
 If you can drive a real browser, such as a browser extension, a browser tool, or computer use, open the profile page and read what it shows a visitor. Tested logged out in December 2026:
 
-- TikTok, `https://www.tiktok.com/@[handle]`: about 30 posts with views. Open a post for its date.
+- TikTok, `https://www.tiktok.com/@[handle]`: about 30 posts with views on load, and 60 or more after two scrolls. A login dialog appears when you open a post or keep scrolling; close it with Skip. A post's ID gives its date: the ID shifted right by 32 bits is its Unix time in seconds, so you need not open each post.
 - Instagram, `https://www.instagram.com/[handle]/reels/`: 12 Reels with views, with no dates on the grid. Open a Reel for its date.
-- X, `https://x.com/[handle]`: about 5 posts with views, likes, reposts, and replies, then a login wall.
+- X, `https://x.com/[handle]`: about 5 posts with views, likes, reposts, and replies, then a login wall. Skip rows from other handles, such as reposts.
+- LinkedIn, `https://www.linkedin.com/company/[name]` (not `/posts/`, which goes to a login wall) or a person's profile: about 10 posts with reactions and comments, dated loosely ("6d"), under a sign-in box. Some company posts are by its staff.
 - Threads: not tested.
 
 Scroll at a person's pace and take only the posts you need. Never post, follow, like, or message. Use the user's own signed-in browser only when they offer it. Signed in, X shows more posts.
@@ -32,7 +45,7 @@ Fetch at most 10 candidate feeds in total, and spend them where the audience is.
 
 ## Rules
 
-1. Fetch each profile once. Do not retry a blocked page, sign in, or use any endpoint not named here.
+1. Fetch each profile once. Do not retry a blocked page, sign in, or use any endpoint not named here or used by the script.
 2. Use a fetched profile only when it returns at least 5 posts with a count. Otherwise ask the user.
 3. To ask the user, offer three ways and take whichever is easiest for them:
    - screenshots of the creator's recent posts with the counts visible

@@ -15,7 +15,7 @@ Find the posts that did far better than their own creator usually does, explain 
    - Use one count for the creator: views when the posts have them, likes otherwise. Say which. A post that has only the other count is left out and listed under **Limits**.
    - Leave out posts from the last 3 calendar days. Their counts are still climbing.
    - Score short video and long video as separate groups.
-   - A group needs 8 posts. With 5 to 7, score it and label it a rough read. With fewer than 5, do not score it.
+   - Each post needs at least 8 other posts in its group. With 5 to 7, score it and label it a rough read. With fewer than 5, do not score it.
    - When the group's median is under 100 views, or under 10 likes where there are no views, do not score it: at that size, multiples are noise.
    - A post's **usual** is the median of the other posts in its group. Its **multiple** is its count divided by its usual.
    - A **standout** is a post at 2x or more.

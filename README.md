@@ -104,10 +104,12 @@ In a chat app with no file access, the skills hand you a file instead. Keep the 
 
 The research skills need each account's recent posts with a count for each.
 
-- Bluesky and YouTube publish these in public feeds. Give the skill a handle, or let it search YouTube for the creators your buyers already watch. Bluesky replies are public too, so comment-mining reads them directly.
+- Bluesky and YouTube publish these in public feeds. Give the skill a handle, or let it search YouTube for the creators your buyers already watch.
+- When your agent can run Python, the skills use a small script, `scripts/fetch.py`, that fetches Bluesky and YouTube and works out each post's usual and multiple. Without Python, the skill follows the same steps by hand.
+- Comment-mining reads Bluesky replies and YouTube comments. For YouTube it uses the official YouTube Data API when you set a free `YOUTUBE_API_KEY`, and otherwise the request youtube.com makes when you scroll to the comments, which YouTube can change at any time.
 - LinkedIn public pages usually show the ten latest posts with reactions and comments.
 - TikTok, Instagram, and X show a login page to a plain fetch, but a real browser sees the posts with their views. If your agent can drive a browser, the skill reads them there.
-- Without a browser, the skill asks you for screenshots, a pasted list, or an export.
+- Without a browser, the skill asks you for screenshots, a pasted list, or an export. For your own posts, an export is easiest. `YOUR-NUMBERS.md` in what-worked says where each platform keeps one.
 
 
 ## Install
