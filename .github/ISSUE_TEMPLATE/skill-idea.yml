@@ -1,0 +1,19 @@
+name: Skill idea
+description: Research you wish an agent could do before you post
+labels: [idea]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What should the skill find out?
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: What would you give it?
+      description: Handles, pasted posts, exports, customer messages
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do this today?

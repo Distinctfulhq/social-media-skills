@@ -1,0 +1,30 @@
+name: A skill gave a wrong answer
+description: A skill scored, fetched, or reported something that was not right
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: outlier-research
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: Claude Code 2.1, Codex, Cursor
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What came back, and what you expected
+    validations:
+      required: true
