@@ -10,11 +10,11 @@ Turn the user's research into next week's **plan**: one angle per **slot**, each
 ## Steps
 
 1. **Read the brief.** Read the user's **brief** from `content-notes/brief.md` or this conversation. You need the weekly rhythm, the pillars with their shares, and the main offer. With no brief, ask for those three. When the user cannot name pillars, every slot serves the main offer or the buyer's problem. Suggest running **business-brief** after this plan.
-2. **Gather the candidates.** Read the newest file in each of these, when it exists:
-   - `content-notes/reviews/` for last week's **bet**
+2. **Gather the candidates.** Read these, when they exist:
+   - the newest file in `content-notes/reviews/` for last week's **bet**
    - `content-notes/buying-questions.md` for questions that keep coming back
-   - `content-notes/research/` for angles from outlier research
-   - `content-notes/newsletter/` for angles from the latest issue
+   - `content-notes/research/`, every file from the last 14 days, for angles from the research skills, including posts worth bringing back
+   - the newest file in `content-notes/newsletter/` for angles from the latest issue
 
    Ask what is fixed next week: a launch, an event, the newsletter send day. When they do not know, assume nothing is fixed.
 

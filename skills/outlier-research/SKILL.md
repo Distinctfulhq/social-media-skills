@@ -1,6 +1,6 @@
 ---
 name: outlier-research
-description: "Finds posts that beat their creator's usual, explains what they share, and maps the patterns to the user's business. Use for content research, creator teardowns, or deciding what to post."
+description: "Finds posts that beat their creator's usual, explains what they share, and maps the patterns to the user's business. Use for content research across several creators, or deciding what to post."
 ---
 
 Find the posts that did far better than their own creator usually does, explain what they share, and map that to the user's business. A big account's average post proves little. A post at 5x its creator's **usual** shows that the idea, hook, or format worked.

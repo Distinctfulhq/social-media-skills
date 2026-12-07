@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "social-media-skills",
-  "version": "1.0.0",
-  "description": "Six agent skills that do the research behind your social posts. You write the posts.",
+  "version": "1.1.0",
+  "description": "Eleven agent skills that do the research behind your social posts: outliers, rising videos, teardowns, comments, buying questions, and reviews. You write the posts.",
   "author": {
     "name": "Distinctful",
     "url": "https://www.distinctful.com"
