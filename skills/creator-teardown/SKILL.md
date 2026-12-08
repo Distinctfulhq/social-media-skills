@@ -5,7 +5,7 @@ description: "Takes one creator or brand account apart: who it serves, what it p
 
 Study one account in depth and show what makes it work: who it is for, what it posts about and how often, which posts beat its own **usual**, and how it turns attention into customers. End with what the user can take from it and what to leave.
 
-**Connected tools.** If a connected tool returns this account's posts with counts, or already scores them against the account's usual, use it in step 2 instead of collecting by hand. Report its numbers exactly as given.
+**Connected tools.** If a connected tool returns this account's posts with counts, or already scores them against the account's usual, use it in step 2 instead of collecting by hand. Report its numbers exactly as given, and still apply step 6's limits: a usual under 100 views, or under 10 likes where there are no views, is not scored.
 
 ## Steps
 

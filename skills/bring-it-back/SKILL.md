@@ -5,7 +5,7 @@ description: "Finds the user's older posts that beat their usual and still hold 
 
 Find the user's older posts that did well and still hold up, and say how to bring each one back. Most of an audience missed a post the first time, and most followers today were not following then. A proven idea shown again in a new shape is the lowest-risk post the user can make.
 
-**Connected tools.** If a connected tool returns the user's past posts with their numbers, or keeps a list of posts to reshare, use it in step 2 instead of asking.
+**Connected tools.** If a connected tool returns the user's past posts with their numbers, or keeps a list of posts to reshare, use it in step 2 instead of asking. When it returns only part of the archive, read back by date until you pass a year. Still apply step 3's limits: a usual under 100 views, or under 10 likes where there are no views, is not scored.
 
 ## Steps
 

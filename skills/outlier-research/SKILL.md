@@ -5,7 +5,7 @@ description: "Finds posts that beat their creator's usual, explains what they sh
 
 Find the posts that did far better than their own creator usually does, explain what they share, and map that to the user's business. A big account's average post proves little. A post at 5x its creator's **usual** shows that the idea, hook, or format worked.
 
-**Connected tools.** If a connected tool returns other creators' posts with counts, or already scores posts against their creator's usual, use it in step 2 instead of collecting by hand. Report its numbers exactly as given.
+**Connected tools.** If a connected tool returns other creators' posts with counts, or already scores posts against their creator's usual, use it in step 2 for the accounts it covers, and collect the rest by hand. Report its numbers exactly as given, and still apply step 3's limits: a usual under 100 views, or under 10 likes where there are no views, is not scored.
 
 ## Steps
 

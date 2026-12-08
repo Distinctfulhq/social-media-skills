@@ -5,7 +5,7 @@ description: "Finds this month's videos in the user's space that already beat th
 
 Find what is starting to work in the user's space this month. A video only a few weeks old that already beats its channel's **usual** is an early signal: older videos have had months to collect views, and this one passed them in weeks. Each run ends with a date to check again, so the user learns which signals held.
 
-**Connected tools.** If a connected tool returns recent posts with counts for creators in the user's space, use it in step 2 alongside YouTube.
+**Connected tools.** If a connected tool returns recent posts with counts for creators in the user's space, use it in step 2 alongside YouTube. Still apply step 3's limit: a usual under 500 views is not scored.
 
 ## Steps
 

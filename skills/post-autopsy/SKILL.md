@@ -5,7 +5,7 @@ description: "Explains why one post took off or flopped against the account's us
 
 Explain one post that did far better or far worse than its account's **usual**. Compare it with the account's other posts, separate what the user can repeat from what was luck, and end with one test that would confirm the cause.
 
-**Connected tools.** If a connected tool returns the user's posts with their numbers, use it in step 2 instead of asking.
+**Connected tools.** If a connected tool returns the user's posts with their numbers, use it in step 2 instead of asking. When it already gives the post's multiple, report it as given, and still call it noise when the usual is under 100 views, or under 10 likes where there are no views.
 
 ## Steps
 
